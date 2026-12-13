@@ -1,0 +1,2 @@
+# MAGD-GitHubProject
+Ethan. S
